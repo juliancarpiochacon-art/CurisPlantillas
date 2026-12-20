@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/detalle.css">
+    <title>Detalle de imagen</title>
+</head>
+<body class="detail-page">
+    <main class="detail-main">
+        <nav class="breadcrumbs" aria-label="Ruta de navegación">
+            <a href="index.html">Explorar</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">Detalle de imagen</span>
+        </nav>
+
+        <header class="detail-heading">
+            <h1>ola ola pasa pasa</h1>
+            <p>Fotografía compartida por la comunidad</p>
+        </header>
+
+        <section class="detail-hero" aria-label="Imagen y calificación">
+            <figure class="featured-image">
+                <img src="./imgs/images (2).png" alt="Paisaje compartido por la comunidad">
+            </figure>
+
+            <aside class="rating-panel">
+                <span class="opinion-label">Tu opinión</span>
+                <h2>Califica esta imagen</h2>
+                <p>¿Qué te pareció esta fotografía?</p>
+                <fieldset class="rating-options">
+                    <legend class="visually-hidden">Selecciona una calificación de una a cinco estrellas</legend>
+                    <div class="rating-stars">
+                        <label class="rating-star">
+                            <input type="radio" name="rating" value="1" aria-label="1 estrella">
+                            <span aria-hidden="true">★</span>
+                        </label>
+                        <label class="rating-star">
+                            <input type="radio" name="rating" value="2" aria-label="2 estrellas">
+                            <span aria-hidden="true">★</span>
+                        </label>
+                        <label class="rating-star">
+                            <input type="radio" name="rating" value="3" aria-label="3 estrellas">
+                            <span aria-hidden="true">★</span>
+                        </label>
+                        <label class="rating-star">
+                            <input type="radio" name="rating" value="4" aria-label="4 estrellas">
+                            <span aria-hidden="true">★</span>
+                        </label>
+                        <label class="rating-star">
+                            <input type="radio" name="rating" value="5" aria-label="5 estrellas">
+                            <span aria-hidden="true">★</span>
+                        </label>
+                    </div>
+                </fieldset>
+                <small class="rating-hint">Selecciona una de las cinco estrellas.</small>
+
+                <hr>
+
+                <h3>Originalidad</h3>
+                <p>Marca esta imagen si te parece una propuesta original.</p>
+                <label class="originality-option">
+                    <input type="checkbox" name="original">
+                    <span>Etiquetar como original</span>
+                </label>
+                <div class="image-actions" role="group" aria-label="Acciones de imagen">
+                    <label class="image-action save-action">
+                        <input class="save-checkbox visually-hidden" type="checkbox" aria-label="Guardar esta imagen">
+                        <span class="save-symbol" aria-hidden="true"></span>
+                        <span class="save-label">Guardar</span>
+                        <span class="saved-label">Guardado</span>
+                    </label>
+                    <a class="image-action download-action" href="./imgs/images (2).png" download="imagen-comunidad.png">
+                        <span class="download-symbol" aria-hidden="true">↓</span>
+                        <span>Descargar</span>
+                    </a>
+                </div>
+            </aside>
+        </section>
+
+        <div class="detail-lower">
+            <section class="detail-panel comments-panel">
+                <h2>Comentarios</h2>
+                <p class="panel-description">Comparte lo que te llamó la atención de esta foto.</p>
+                <label class="visually-hidden" for="comment-text">Escribe tu comentario</label>
+                <textarea id="comment-text" placeholder="Escribe tu comentario..."></textarea>
+                <div class="comment-actions">
+                    <button type="button">Publicar comentario</button>
+                </div>
+
+                <h3 class="sample-comments-title">Comentarios de ejemplo</h3>
+                <article class="comment-item">
+                    <h4>Una persona de la comunidad</h4>
+                    <p>El reflejo del lago hace que la foto se sienta muy tranquila.</p>
+                </article>
+                <article class="comment-item">
+                    <h4>Otra persona</h4>
+                    <p>Me gusta cómo la luz resalta las montañas al fondo.</p>
+                </article>
+            </section>
+
+            <section class="detail-panel related-panel">
+                <h2>Imágenes relacionadas</h2>
+                <p class="panel-description">Más paisajes de la comunidad.</p>
+                <div class="related-grid">
+                    <a class="related-image" href="detalle.html?imagen=3">
+                        <span class="related-thumbnail">
+                            <img src="./imgs/images (3).png" alt="Paisaje relacionado 1">
+                        </span>
+                        <span>Un lugar tranquilo</span>
+                    </a>
+                    <a class="related-image" href="detalle.html?imagen=4">
+                        <span class="related-thumbnail">
+                            <img src="./imgs/images (4).png" alt="Paisaje relacionado 2">
+                        </span>
+                        <span>Reflejos en el agua</span>
+                    </a>
+                    <a class="related-image" href="detalle.html?imagen=5">
+                        <span class="related-thumbnail">
+                            <img src="./imgs/images (5).png" alt="Paisaje relacionado 3">
+                        </span>
+                        <span>Verde de montaña</span>
+                    </a>
+                    <a class="related-image" href="detalle.html?imagen=6">
+                        <span class="related-thumbnail">
+                            <img src="./imgs/images (6).png" alt="Paisaje relacionado 4">
+                        </span>
+                        <span>Luz de la mañana</span>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="detail-footer">
+        <strong>Explorar</strong>
+        <span>Galería de la comunidad.</span>
+        <nav aria-label="Enlaces de ayuda">
+            <a href="index.html">Explorar</a>
+            <a href="index.html">Ayuda</a>
+        </nav>
+    </footer>
+    <script>
+        const requestedImage = Number(new URLSearchParams(window.location.search).get("imagen"));
+        const imageNumber = Number.isInteger(requestedImage) && requestedImage >= 2 && requestedImage <= 13
+            ? requestedImage
+            : 2;
+        const imagePath = `./imgs/images (${imageNumber}).png`;
+        const featuredImage = document.querySelector(".featured-image img");
+        const downloadLink = document.querySelector(".download-action");
+
+        featuredImage.src = imagePath;
+        featuredImage.alt = `Imagen ${imageNumber} de la comunidad`;
+        downloadLink.href = imagePath;
+        downloadLink.download = `imagen-${imageNumber}.png`;
+    </script>
+</body>
+</html>

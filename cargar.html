@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Cargar imágenes</title>
+</head>
+<body>
+    <header class="upload-header">
+        <a class="back-link" href="index.html">Volver al inicio</a>
+        <h1>Cargar imágenes</h1>
+        <a class="upload-logo" href="index.html" aria-label="Ir al inicio">
+            <img src="./imgs/logo.png" alt="Logo">
+        </a>
+    </header>
+
+    <main class="upload-main">
+        <section class="upload-card" aria-labelledby="upload-title">
+            <h2 id="upload-title">Sube tus imágenes</h2>
+            <p class="upload-description">Selecciona una o varias imágenes desde tu dispositivo.</p>
+
+            <label class="upload-dropzone" for="image-files">
+                <span class="upload-mark" aria-hidden="true">+</span>
+                <span class="dropzone-title">Elige imágenes para cargar</span>
+                <span class="dropzone-description">Formatos compatibles: JPG, PNG y GIF</span>
+                <span class="select-files">Seleccionar imágenes</span>
+                <input class="file-input" id="image-files" name="imagenes" type="file" accept="image/*" multiple>
+            </label>
+        </section>
+
+        <section class="uploaded-card" aria-labelledby="uploaded-title">
+            <div class="uploaded-heading">
+                <h2 id="uploaded-title">Imágenes cargadas</h2>
+            </div>
+            <div class="empty-state">
+                <span class="empty-mark" aria-hidden="true">□</span>
+                <p>Aún no hay imágenes cargadas.</p>
+                <span>Las imágenes aparecerán aquí.</span>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

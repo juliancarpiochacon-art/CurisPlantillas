@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/coleccion.css">
+    <title>Mi colección</title>
+</head>
+<body class="collection-page">
+    <header class="collection-header">
+        <a class="collection-logo" href="index.html" aria-label="Ir al inicio">
+            <img src="./imgs/logo.png" alt="Logo">
+        </a>
+        <h1>Mi colección</h1>
+        <nav class="collection-header-nav" aria-label="Navegación principal">
+            <a href="index.html">Explorar</a>
+            <a href="cargar.html">Cargar imagen</a>
+        </nav>
+    </header>
+
+    <main class="collection-main">
+        <div class="collection-intro">
+            <p class="collection-eyebrow">Tu espacio personal</p>
+            <h2>Imágenes que quieres conservar</h2>
+            <p>Encuentra aquí tus imágenes guardadas, las que te gustan y tus favoritas.</p>
+        </div>
+
+        <nav class="collection-categories" aria-label="Categorías de tu colección">
+            <a href="#guardados"><span aria-hidden="true">▣</span> Guardados</a>
+            <a href="#me-gusta"><span aria-hidden="true">♥</span> Me gusta</a>
+            <a href="#favoritos"><span aria-hidden="true">★</span> Favoritos</a>
+        </nav>
+
+        <div class="collection-sections">
+            <section class="collection-section" id="guardados" aria-labelledby="guardados-title">
+                <div class="collection-section-heading">
+                    <div>
+                        <h2 id="guardados-title"><span aria-hidden="true">▣</span> Guardados</h2>
+                        <p>Imágenes que has guardado para ver más tarde.</p>
+                    </div>
+                    <span class="collection-count">1 imagen</span>
+                </div>
+                <div class="collection-grid">
+                    <a class="collection-card" href="detalle.html?imagen=7">
+                        <img src="./imgs/images (7).png" alt="Paisaje tranquilo junto al agua">
+                        <span class="collection-card-info">
+                            <strong>Donde empieza la calma</strong>
+                            <span>Guardada en tu colección</span>
+                        </span>
+                    </a>
+                </div>
+            </section>
+
+            <section class="collection-section" id="me-gusta" aria-labelledby="me-gusta-title">
+                <div class="collection-section-heading">
+                    <div>
+                        <h2 id="me-gusta-title"><span aria-hidden="true">♥</span> Me gusta</h2>
+                        <p>Publicaciones a las que les has dado me gusta.</p>
+                    </div>
+                    <span class="collection-count">1 imagen</span>
+                </div>
+                <div class="collection-grid">
+                    <a class="collection-card" href="detalle.html?imagen=8">
+                        <img src="./imgs/images (8).png" alt="Paisaje de montaña reflejado en el agua">
+                        <span class="collection-card-info">
+                            <strong>Reflejos en el agua</strong>
+                            <span>Te gusta esta imagen</span>
+                        </span>
+                    </a>
+                </div>
+            </section>
+
+            <section class="collection-section" id="favoritos" aria-labelledby="favoritos-title">
+                <div class="collection-section-heading">
+                    <div>
+                        <h2 id="favoritos-title"><span aria-hidden="true">★</span> Favoritos</h2>
+                        <p>Imágenes especiales que marcaste como favoritas.</p>
+                    </div>
+                    <span class="collection-count">1 imagen</span>
+                </div>
+                <div class="collection-grid">
+                    <a class="collection-card" href="detalle.html?imagen=9">
+                        <img src="./imgs/images (9).png" alt="Paisaje natural favorito">
+                        <span class="collection-card-info">
+                            <strong>Un lugar tranquilo</strong>
+                            <span>En tus favoritos</span>
+                        </span>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="collection-footer">
+        <p>&copy; 2026 Mi Sitio Web. Todos los derechos reservados.</p>
+        <a href="index.html">Volver a explorar</a>
+    </footer>
+</body>
+</html>
